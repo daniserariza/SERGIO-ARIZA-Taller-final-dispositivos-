@@ -1,0 +1,19 @@
+# archivos generados por gradle y la compilacion
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# configuracion local de cada computador (ruta del sdk)
+local.properties
+
+# archivos del ide que cambian en cada maquina
+*.iml
+.idea/
+
+# sistema operativo
+.DS_Store
+Thumbs.db

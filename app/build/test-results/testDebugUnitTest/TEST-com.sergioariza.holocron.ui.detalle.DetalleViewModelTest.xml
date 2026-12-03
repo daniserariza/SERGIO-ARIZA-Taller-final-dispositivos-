@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.sergioariza.holocron.ui.detalle.DetalleViewModelTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-03T04:15:48.324Z" hostname="HP-DE-SERGIO" time="0.242">
-  <properties/>
-  <testcase name="cargarElMismoIdDosVeces_soloHaceUnaPeticion" classname="com.sergioariza.holocron.ui.detalle.DetalleViewModelTest" time="0.237"/>
-  <testcase name="reintentar_fuerzaUnaNuevaPeticion" classname="com.sergioariza.holocron.ui.detalle.DetalleViewModelTest" time="0.004"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>
