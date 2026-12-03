@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.sergioariza.holocron.app-mergeDebugResources-37:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\HP\\.gradle\\caches\\9.5.0\\transforms\\1189040cb13b469d94a536d98239f5ac\\transformed\\material3\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

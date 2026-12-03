@@ -1,0 +1,2 @@
+12-03 04:11:14.912 D/Holocron(17925): GET people/1/
+12-03 04:11:15.441 D/Holocron(17925): Detalle 1 en 529 ms

@@ -1,0 +1,10 @@
+12-03 04:12:19.239 D/Holocron(21419): GET people/17/
+12-03 04:12:21.138 E/Holocron(21419): Fallo de red: HttpException
+12-03 04:12:21.138 E/Holocron(21419): retrofit2.HttpException: HTTP 404 
+12-03 04:12:21.138 E/Holocron(21419): 	at retrofit2.KotlinExtensions$await$2$2.onResponse(KotlinExtensions.kt:53)
+12-03 04:12:21.138 E/Holocron(21419): 	at retrofit2.OkHttpCall$1.onResponse(OkHttpCall.java:164)
+12-03 04:12:21.138 E/Holocron(21419): 	at okhttp3.RealCall$AsyncCall.execute(RealCall.java:174)
+12-03 04:12:21.138 E/Holocron(21419): 	at okhttp3.internal.NamedRunnable.run(NamedRunnable.java:32)
+12-03 04:12:21.138 E/Holocron(21419): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-03 04:12:21.138 E/Holocron(21419): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-03 04:12:21.138 E/Holocron(21419): 	at java.lang.Thread.run(Thread.java:1571)

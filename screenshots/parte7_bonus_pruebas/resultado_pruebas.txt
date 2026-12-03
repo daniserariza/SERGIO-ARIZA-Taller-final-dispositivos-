@@ -1,0 +1,24 @@
+resultado de ./gradlew testDebugUnitTest
+fecha: 2026-12-02 23:16
+
+com.sergioariza.holocron.data.mapper.StarWarsMappersTest  ->  pruebas: 5, fallos: 0, errores: 0
+    [ok] toDetalle_convierteValoresDesconocidosEnNull
+    [ok] toPaginaPersonajes_usaNextParaSaberSiHayMas
+    [ok] idDesdeUrl_extraeElIdDeLaUrl
+    [ok] toPelicula_conservaElNumeroDeEpisodio
+    [ok] aDoubleONull_limpiaComasYDesconocidos
+
+com.sergioariza.holocron.ui.detalle.DetalleViewModelTest  ->  pruebas: 2, fallos: 0, errores: 0
+    [ok] cargarElMismoIdDosVeces_soloHaceUnaPeticion
+    [ok] reintentar_fuerzaUnaNuevaPeticion
+
+com.sergioariza.holocron.ui.personajes.PersonajesViewModelTest  ->  pruebas: 7, fallos: 0, errores: 0
+    [ok] cargarMas_concatenaSinDuplicarYOcultaElBotonAlFinal
+    [ok] busquedaSinResultados_emiteEmptyConLaConsulta
+    [ok] cargarMas_conError_conservaLaListaYLlenaErrorPaginacion
+    [ok] reintentar_despuesDeUnError_cargaLaLista
+    [ok] alIniciar_emiteSuccessConLaPrimeraPagina
+    [ok] busquedaConResultados_emiteSuccessSinPaginacion
+    [ok] sinInternet_emiteErrorConMensajeAmigable
+
+total: 14 pruebas, 0 fallos

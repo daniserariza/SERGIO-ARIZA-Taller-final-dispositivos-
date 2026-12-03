@@ -1,0 +1,6 @@
+12-03 04:12:51.885 D/Holocron(21419): GET people/1/ (secuencial)
+12-03 04:12:52.540 D/Holocron(21419): Detalle SECUENCIAL 1 en 655 ms
+12-03 04:13:08.115 D/Holocron(21419): GET people/1/ (secuencial)
+12-03 04:13:08.665 D/Holocron(21419): Detalle SECUENCIAL 1 en 550 ms
+12-03 04:13:24.235 D/Holocron(21419): GET people/1/ (secuencial)
+12-03 04:13:24.796 D/Holocron(21419): Detalle SECUENCIAL 1 en 561 ms

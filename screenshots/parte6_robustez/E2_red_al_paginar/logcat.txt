@@ -1,0 +1,3 @@
+12-03 04:09:30.883 D/Holocron(17925): GET people/?page=2
+12-03 04:09:30.911 E/Holocron(17925): Fallo de red: UnknownHostException
+12-03 04:10:04.595 D/Holocron(17925): GET people/?page=2
